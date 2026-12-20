@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=r2ryan&label=Profile%20views&color=0e75b6&style=flat" alt="r2ryan" /> </p>
 
-- 🔭 I’m currently working on [University Builder](https://github.com/R2RyAn/UniversityBuilder)
+- 🔭 I’m currently working on crazy stuff
 
 - 🌱 I’m currently learning **SQL, React and C++**
 
